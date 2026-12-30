@@ -1,0 +1,14 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "JFA Bigband",
+    "description": "",
+    "home_page_url": "https://github.com/jfa-bigband/jfa-bigband",
+    "feed_url": "https://github.com/jfa-bigband/jfa-bigband/feed.json",
+    "user_comment": "",
+    "icon": "https://github.com/jfa-bigband/jfa-bigband/media/website/JFA-Bigband-Logo-breit.jpg",
+    "author": {
+        "name": "Frieder"
+    },
+    "items": [
+    ]
+}
